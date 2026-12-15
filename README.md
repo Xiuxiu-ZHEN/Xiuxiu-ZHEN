@@ -22,7 +22,7 @@
 | Projet | Ce que c'est | Stack |
 |---|---|---|
 | **[transcendence](https://github.com/lumaruyam/ft_transcendence)** | Espace de travail collaboratif (Kanban lié à GitHub, tableau blanc, notes, fichiers, temps réel) en équipe de 5. J'étais cheffe de projet et développeuse full-stack. | Svelte 5, TypeScript, Fastify, Prisma, PostgreSQL, Socket.IO, Yjs |
-| **webserv** | Serveur HTTP : GET/POST/DELETE, fichiers de configuration, CGI | C++ |
+| **[webserv](https://github.com/bofar26/webservwithxiuxiu)** | Serveur HTTP/1.1 non bloquant (un seul poll()) : GET/POST/DELETE, upload, CGI, fichiers de configuration — en binôme | C++ |
 | **cub3d** | Moteur de rendu 3D en raycasting (en binôme), j'étais en charge du parsing | C, MiniLibX |
 | **Inception** | Infrastructure conteneurisée : NGINX (TLS), WordPress, MariaDB | Docker Compose |
 | **[minishell](https://github.com/Xiuxiu-ZHEN/minishell)** | Shell Unix : pipes, redirections, variables d'environnement | C |
