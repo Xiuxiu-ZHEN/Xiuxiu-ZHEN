@@ -21,12 +21,13 @@
 
 | Projet | Ce que c'est | Stack |
 |---|---|---|
-| **transcendence** | Espace de travail collaboratif (Kanban lié à GitHub, tableau blanc, notes, fichiers, temps réel) en équipe de 5. J'étais cheffe de projet et développeuse full-stack. | Svelte 5, TypeScript, Fastify, Prisma, PostgreSQL, Socket.IO, Yjs |
+| **[transcendence](https://github.com/lumaruyam/ft_transcendence)** | Espace de travail collaboratif (Kanban lié à GitHub, tableau blanc, notes, fichiers, temps réel) en équipe de 5. J'étais cheffe de projet et développeuse full-stack. | Svelte 5, TypeScript, Fastify, Prisma, PostgreSQL, Socket.IO, Yjs |
 | **webserv** | Serveur HTTP : GET/POST/DELETE, fichiers de configuration, CGI | C++ |
-| **[cub3d](https://github.com/Xiuxiu-ZHEN/cub3d)** | Moteur de rendu 3D en raycasting (en binôme), j'étais en charge du parsing | C, MiniLibX |
+| **cub3d** | Moteur de rendu 3D en raycasting (en binôme), j'étais en charge du parsing | C, MiniLibX |
 | **Inception** | Infrastructure conteneurisée : NGINX (TLS), WordPress, MariaDB | Docker Compose |
 | **[minishell](https://github.com/Xiuxiu-ZHEN/minishell)** | Shell Unix : pipes, redirections, variables d'environnement | C |
 | **[philo](https://github.com/Xiuxiu-ZHEN/philo)** | Problème des philosophes : threads et mutex | C |
+| **[C++ Modules](https://github.com/Xiuxiu-ZHEN/cpp)** | Programmation orientée objet en C++98 : héritage, polymorphisme, templates, STL | C++ |
 
 ---
 
